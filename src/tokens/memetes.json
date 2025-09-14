@@ -1,0 +1,19 @@
+{
+  "chainId": 101,
+  "address": "H24bjDvK4hfi1vcN3gbFP4qBEYgDCNac4jNqAmnpump",
+  "symbol": "MET",
+  "name": "Memetes",
+  "decimals": 6,
+  "logoURI": "https://www.latestata.it/whitepaper/img/memetes-logo.png",
+  "tags": ["utility-token", "memecoin"],
+  "extensions": {
+    "website": "https://www.latestata.it",
+    "whitepaper": "https://www.latestata.it/whitepaper/",
+    "twitter": "https://twitter.com/latestata",
+    "telegram": "https://t.me/latestata",
+    "discord": "https://discord.com/invite/9v3kuJb2UY",
+    "facebook": "https://www.facebook.com/LaTestataOnline",
+    "instagram": "https://www.instagram.com/latestata.it/",
+    "linkedin": "https://www.linkedin.com/company/latestata/"
+  }
+}
